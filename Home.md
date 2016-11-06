@@ -1,8 +1,10 @@
-## Welcome to the Wikileaks search app.
+## Welcome to Wikileaks Digger!
 
 This is a modded version of the original project to focus on bulk searching the emails.
 
-[Source Code](https://github.com/defiancedev/Wikileaks)
+[Source Code](https://github.com/defiancedev/WikileakDigger/)
+
+[Beta Release](https://treemon.visualstudio.com/MyFirstProject/_versioncontrol)
 
 ### Setting Up
 
