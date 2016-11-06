@@ -4,7 +4,8 @@ This is a modded version of the original project to focus on bulk searching the 
 
 [Source Code](https://github.com/defiancedev/WikileakDigger/)
 
-[Beta Release](https://treemon.visualstudio.com/MyFirstProject/_versioncontrol)
+[Beta Release](https://github.com/defiancedev/WikileakDigger/releases
+)
 
 ### Setting Up
 
